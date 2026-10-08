@@ -20,6 +20,9 @@ jobs:
           distribution: 'temurin'
           cache: maven
 
+      - name: API endpoints doc is up to date
+        run: python3 scripts/generate-api-endpoints.py --check
+
       - name: Build and test
         run: ./mvnw clean install
 

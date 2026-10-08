@@ -255,6 +255,12 @@ GET  /api/billing/folios/{folioId}
 Valor monetário trafega como **string decimal** (`"180.00"`), para não perder
 precisão no JavaScript.
 
+A lista de rotas e perfis é `docs/api-endpoints.md`, **gerada** dos controllers
+por `scripts/generate-api-endpoints.py`. Mudou controller, rode o script; o CI
+falha com o arquivo desatualizado. O formato de corpo e resposta mora no
+`*Request`/`*Response` do pacote `web/`; contrato escrito à mão já derrubou uma
+tela inteira.
+
 ---
 
 ## Comandos
@@ -343,6 +349,14 @@ repetir a implementação.
 Se a especificação estiver ambígua ou faltar uma regra de negócio, **pare e
 pergunte**. Não invente comportamento de negócio. Não altere arquivo fora do
 escopo da task.
+
+## Erros e mitigações
+
+`docs/erros-e-mitigacoes.md` registra o que já quebrou, por quê e qual guarda
+impede a volta. **Antes** de mexer numa área, procure nele pelo módulo. **Depois**
+de corrigir um erro que custou mais que alguns minutos, acrescente a entrada no
+mesmo commit da correção. Guarda é teste, regra de CI ou convenção escrita;
+quando não houver, a entrada diz "sem guarda".
 
 ## Registro de decisões
 
