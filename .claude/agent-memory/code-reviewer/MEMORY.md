@@ -7,3 +7,8 @@
 - [Task 1.5 review (dining tables)](project_task_1_5_dining_table.md) — comparator probe recipe, area case tie-break divergence from #11, stale decision log
 - [Task 2.2 review (tab)](project_task_2_2_tab.md) — same-item double cancel race under FOR KEY SHARE, unfiltered list untested, V7/doc diff recipe
 - [Task 3.6 review (tab transfer/merge/move)](project_task_3_6_tab_transfer.md) — "the new tab starts fresh" pattern: /move drops splitGroup + serviceChargeApplied; lock order proven sound
+- [Displaced javadoc / RequestParam validation](review_inserted_method_displaced_javadoc.md) — inserted method steals neighbor's javadoc; @Pattern on @RequestParam gives 400 in Boot 4
+- [Task qr-table-ordering review](project_task_qr_table_ordering.md) — locks verified; EXPIRED/NOT_PENDING by job timing; public error detail leaks table id
+- [Task qr-table-payment review](project_task_qr_table_payment.md) — rounds 1-2: invariant verified; job lock order open; counter refund desync; split groups vs frozen shares
+- [Task folio-adjustment-idempotency review](project_task_folio_adjustment_idempotency.md) — replay/locks sound; DB race untested; NOT VALID check blocks UPDATE of legacy rows (probe recipe)
+- [Task no-preparation-items review](project_task_no_preparation_items.md) — all TabItem paths verified; KDS reloads on any message; frozen-field domain tests can't fail

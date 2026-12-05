@@ -2,7 +2,7 @@
 name: unit-tester
 description: Escreve testes de unidade JUnit a partir da especificação e das assinaturas públicas, sem ler a implementação. Use após uma task de implementação.
 tools: Read, Write, Edit, Grep, Glob, Bash
-model: inherit
+model: sonnet
 color: green
 ---
 

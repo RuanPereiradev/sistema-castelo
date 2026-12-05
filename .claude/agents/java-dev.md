@@ -2,7 +2,7 @@
 name: java-dev
 description: Implementa código de produção Java/Spring do sistema hotel/restaurante. Use para tasks de implementação de agregados, casos de uso, controllers e migrations.
 tools: Read, Write, Edit, Grep, Glob, Bash
-model: inherit
+model: sonnet
 color: blue
 ---
 

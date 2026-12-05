@@ -2,7 +2,7 @@
 name: code-reviewer
 description: Revisa código Java/Spring recém-escrito contra as convenções do projeto. Use após qualquer task de implementação, antes da revisão humana.
 tools: Read, Grep, Glob, Bash
-model: inherit
+model: sonnet
 memory: project
 color: yellow
 ---
